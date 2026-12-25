@@ -5,6 +5,7 @@ public class StudentNithin {
 	public static void main(String[] args) {
 		
 		Students nithin = new Students();
+		Students anandh = new Students();
 		Students kn = new Students(133, "nithin", 20);
 		Students kn1 = new Students(1331, "nithin1", 201);
 		nithin.age = 21; 
