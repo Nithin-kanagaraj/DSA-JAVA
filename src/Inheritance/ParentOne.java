@@ -1,7 +1,7 @@
 package Inheritance;
 
 public class ParentOne {
-	String familyName;
+	private String familyName;
 	String father;
 	String mother;
 	String siblings;
@@ -26,5 +26,9 @@ public class ParentOne {
 
 	public void profession() {
 		System.out.print("Employeess");
+	}
+	
+	public String toString() {
+		return "familyName: "+ familyName + "father: " + father + "mother: "+mother+"Siblings : "+siblings;
 	}
 }

@@ -24,4 +24,7 @@ public class ChildOne extends ParentOne{
 		// TODO Auto-generated method stub
 		super.profession();
 	}
+	public String toString() {
+		return super.toString() + " familyMembers: "+ familyMembers + "car: "+car+"location: "+location;
+	}
 }

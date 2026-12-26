@@ -30,5 +30,8 @@ public class Maain {
 		System.out.println(c1.familyMembers);
 		System.out.println(c1.siblings);
 		
+		ChildOne child11 = new ChildOne("pattakaran kulam", "sk", "vv", "Single", 4, 00, "Nkl");
+		System.out.println(child11);
+		
 	}
 }
